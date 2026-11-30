@@ -45,6 +45,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://huggingface.co/spaces/dlouapre/looped-transformers][Looped transformers: thinking twice with the same weights - a Hugging Face Space by dlouapre]] #LoopedTransformers
 + [[https://mistral.ai/news/mistral-multimodal-embed/][Mistral Multimodal Embed, aka Clipstral | Mistral]] #Embedding #MultiModal
 + [[https://sage-med-preview.github.io/][Sage-Med: Scaling Medical Multimodal Intelligence]] #Medicine #David
++ [[https://iclr-blogposts.github.io/2026/blog/2026/diffusion-architecture-evolution/][From U-Nets to DiTs: The Architectural Evolution of Text-to-Image Diffusion Models (2021–2025) | ICLR Blogposts 2026]] #ImageGeneration
 
 
 ** Octubre 2026
