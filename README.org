@@ -44,6 +44,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://amaarora.github.io/posts/2026-25-11-deepdive-into-clef.html][Deep dive into CLEF with step by step walkthrough of its model architecture in PyTorch – Aman Arora’s Blog]] #DecisionModel
 + [[https://huggingface.co/spaces/dlouapre/looped-transformers][Looped transformers: thinking twice with the same weights - a Hugging Face Space by dlouapre]] #LoopedTransformers
 + [[https://mistral.ai/news/mistral-multimodal-embed/][Mistral Multimodal Embed, aka Clipstral | Mistral]] #Embedding #MultiModal
++ [[https://sage-med-preview.github.io/][Sage-Med: Scaling Medical Multimodal Intelligence]] #Medicine #David
 
 
 ** Octubre 2026
