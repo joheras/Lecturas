@@ -8,6 +8,11 @@ Este repositorio es una recopilación de lecturas.
 
 * Lecturas del year 2026
 
+** Diciembre 2026
+
++ [[https://www.iiconocimiento.com/noticias/plataforma-claro-y-facil/][Plataforma Claro y Fácil - IIC]] #Mirari #LecturaFacil
+
+
 ** Noviembre 2026
 
 + [[https://huggingface.co/blog/decision][Decision Models in Hugging Face]] #DecisionModels
