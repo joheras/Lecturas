@@ -12,6 +12,7 @@ Este repositorio es una recopilación de lecturas.
 
 + [[https://www.iiconocimiento.com/noticias/plataforma-claro-y-facil/][Plataforma Claro y Fácil - IIC]] #Mirari #LecturaFacil
 + [[https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/][CellGemma: Predicting cell responses to help accelerate cancer research]] #Gemma #Cancer
++ [[https://arxiv.org/abs/2611.25509][2611.25509 LingSante MedGuard Technical Report]] #Guardrails
 
 
 ** Noviembre 2026
