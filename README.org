@@ -11,6 +11,7 @@ Este repositorio es una recopilación de lecturas.
 ** Diciembre 2026
 
 + [[https://www.iiconocimiento.com/noticias/plataforma-claro-y-facil/][Plataforma Claro y Fácil - IIC]] #Mirari #LecturaFacil
++ [[https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/][CellGemma: Predicting cell responses to help accelerate cancer research]] #Gemma #Cancer
 
 
 ** Noviembre 2026
