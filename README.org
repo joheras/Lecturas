@@ -15,6 +15,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://arxiv.org/abs/2611.25509][2611.25509 LingSante MedGuard Technical Report]] #Guardrails
 + [[https://share.solveit.pub/d/f3f1edbdaeca3085c535a76a112c4f37][An Intuitive Guide to Flow Matching]] #FloowMatching #Generation
 + [[https://huggingface.co/blog/Arm/edge-ai-in-wonderland][Edge AI in wonderland]] #EdgeAI
++ [[https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026][State of Open Source on Hugging Face: Fall 2026]] #OpenSource
 
 
 ** Noviembre 2026
