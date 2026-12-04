@@ -18,6 +18,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026][State of Open Source on Hugging Face: Fall 2026]] #OpenSource
 + [[https://blog.google/innovation-and-ai/technology/health/medgemma-2/][Introducing MedGemma 2: our most advanced open model for healthcare]] #David #Medical
 + [[https://huggingface.co/blog/qwen4][Welcome Qwen 4: Cutting-edge intelligence on-device]] #Models
++ [[https://huggingface.co/blog/qvac/visionpsy2-blog][VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]] #VLM #Edge
 
 
 ** Noviembre 2026
