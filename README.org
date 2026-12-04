@@ -16,6 +16,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://share.solveit.pub/d/f3f1edbdaeca3085c535a76a112c4f37][An Intuitive Guide to Flow Matching]] #FloowMatching #Generation
 + [[https://huggingface.co/blog/Arm/edge-ai-in-wonderland][Edge AI in wonderland]] #EdgeAI
 + [[https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026][State of Open Source on Hugging Face: Fall 2026]] #OpenSource
++ [[https://blog.google/innovation-and-ai/technology/health/medgemma-2/][Introducing MedGemma 2: our most advanced open model for healthcare]] #David #Medical
 
 
 ** Noviembre 2026
