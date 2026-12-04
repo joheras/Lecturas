@@ -19,6 +19,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://blog.google/innovation-and-ai/technology/health/medgemma-2/][Introducing MedGemma 2: our most advanced open model for healthcare]] #David #Medical
 + [[https://huggingface.co/blog/qwen4][Welcome Qwen 4: Cutting-edge intelligence on-device]] #Models
 + [[https://huggingface.co/blog/qvac/visionpsy2-blog][VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]] #VLM #Edge
++ [[https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual][EVA-Bench Goes Multilingual: What English Scores Don&#39;t Tell You]] #Multilingual #Dataset #Speech
 
 
 ** Noviembre 2026
