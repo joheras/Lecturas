@@ -24,6 +24,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://huggingface.co/blog/allenai/specter3][SPECTER3: Embeddings for scientific search and patent retrieval]] #Retrieval
 + [[https://x.com/calvincongelado/status/2128562482411372587][Calvin Qi on X: &quot;Fine-Tuning Retrieval Models for Legal Research&quot; / X]] #Retrieval #FineTuning
 + [[https://huggingface.co/blog/qvac/transcribepsy2][QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU]] #ASR
++ [[https://paperswithcode.co/pdf/134712][Papers with Code]] #GenerationModels
 
 
 ** Noviembre 2026
