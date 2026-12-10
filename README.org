@@ -26,6 +26,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://huggingface.co/blog/qvac/transcribepsy2][QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU]] #ASR
 + [[https://paperswithcode.co/pdf/134712][Papers with Code]] #GenerationModels
 + [[https://compvis.github.io/vimo-tracker/][VimoTracker &middot; Robust, Then Precise: Making Video Models Great Point Trackers]] #Tracking #3Claveles
++ [[https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/][Post&#x2d;Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain | NVIDIA Technical Blog]] #Science #RL
 
 
 ** Noviembre 2026
