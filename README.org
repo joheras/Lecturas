@@ -27,6 +27,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://paperswithcode.co/pdf/134712][Papers with Code]] #GenerationModels
 + [[https://compvis.github.io/vimo-tracker/][VimoTracker &middot; Robust, Then Precise: Making Video Models Great Point Trackers]] #Tracking #3Claveles
 + [[https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/][Post&#x2d;Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain | NVIDIA Technical Blog]] #Science #RL
++ [[https://zitniklab.hms.harvard.edu/AIM2/#][Home | AIM 2]] #MedicalAI
 
 
 ** Noviembre 2026
