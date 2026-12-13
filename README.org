@@ -29,6 +29,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/][Post&#x2d;Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain | NVIDIA Technical Blog]] #Science #RL
 + [[https://zitniklab.hms.harvard.edu/AIM2/#][Home | AIM 2]] #MedicalAI
 + [[https://huggingface.co/spaces/rohanarun/super-vision-halo-writeup][Super-Vision &amp; Halo Evo — WhiteCircle Halo Competition - a Hugging Face Space by rohanarun]] #David #VLM
++ [[https://jbhuang0604.github.io/awesome_tips.html][Awesome Tips · Jia-Bin Huang]] #Doctorandos
 
 
 ** Noviembre 2026
