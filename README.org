@@ -33,6 +33,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2009/02-minimizar-anonimizar-pii.ipynb#scrollTo=61d6cc0e][Google Colab]] #Seridad #Privacidad #Gobernanza #Notebook
 + [[https://huggingface.co/blog/ibm-research/rad-tfm][Building Robust and Domain-Adapted Tabular Foundation Models]] #TabularData
 + [[https://huggingface.co/blog/diffusersjs][Introducing Diffusers.js: local image, video and music generation in your browser]] #Diffusers #JavaScript
++ [[https://huggingface.co/blog/phonon-small][Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB]] #Text2Speech
 
 
 ** Noviembre 2026
