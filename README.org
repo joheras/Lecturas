@@ -31,6 +31,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://huggingface.co/spaces/rohanarun/super-vision-halo-writeup][Super-Vision &amp; Halo Evo — WhiteCircle Halo Competition - a Hugging Face Space by rohanarun]] #David #VLM
 + [[https://jbhuang0604.github.io/awesome_tips.html][Awesome Tips · Jia-Bin Huang]] #Doctorandos
 + [[https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2009/02-minimizar-anonimizar-pii.ipynb#scrollTo=61d6cc0e][Google Colab]] #Seridad #Privacidad #Gobernanza #Notebook
++ [[https://huggingface.co/blog/ibm-research/rad-tfm][Building Robust and Domain-Adapted Tabular Foundation Models]] #TabularData
 
 
 ** Noviembre 2026
