@@ -37,6 +37,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://cameronrwolfe.substack.com/p/decision-models][Decision Models: Jev, Kev, Mammoth, Nimble, and More]] #DecisionModels
 + [[https://huggingface.co/google/gnm-v4][google/gnm-v4 · Hugging Face]] #LSEAvatar
 + [[https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/][Introducing EmbeddingGemma for Biomedicine]] #Embeddings #David
++ [[https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015#pcbi-1015015-g001][Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence | PLOS Computational Biology]] #Software
 
 
 ** Noviembre 2026
