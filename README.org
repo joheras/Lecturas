@@ -35,6 +35,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://huggingface.co/blog/diffusersjs][Introducing Diffusers.js: local image, video and music generation in your browser]] #Diffusers #JavaScript
 + [[https://huggingface.co/blog/phonon-small][Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB]] #Text2Speech
 + [[https://cameronrwolfe.substack.com/p/decision-models][Decision Models: Jev, Kev, Mammoth, Nimble, and More]] #DecisionModels
++ [[https://huggingface.co/google/gnm-v4][google/gnm-v4 · Hugging Face]] #LSEAvatar
 
 
 ** Noviembre 2026
