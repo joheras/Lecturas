@@ -40,6 +40,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015#pcbi-1015015-g001][Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence | PLOS Computational Biology]] #Software
 + [[https://openreview.net/forum?id=nFVsK3QLgs][Verifying your browser | OpenReview]] #LSEAvatar #Dataset
 + [[https://arxiv.org/abs/2608.07705][2608.07705 Protecting patient privacy in clinical foundation models: Technical and legal perspectives]] #Privacy
++ [[https://arxiv.org/abs/2612.04416][2612.04416 Objev: A Unified Object-Centric Decision Model]] #DecisionModel #David
 
 
 ** Noviembre 2026
