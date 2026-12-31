@@ -42,6 +42,7 @@ Este repositorio es una recopilación de lecturas.
 + [[https://arxiv.org/abs/2608.07705][2608.07705 Protecting patient privacy in clinical foundation models: Technical and legal perspectives]] #Privacy
 + [[https://arxiv.org/abs/2612.04416][2612.04416 Objev: A Unified Object-Centric Decision Model]] #DecisionModel #David
 + [[https://arxiv.org/abs/2301.08243][2301.08243 Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture]] #JEPA
++ [[https://huggingface.co/TelegramMessenger/TinyASR][TelegramMessenger/TinyASR · Hugging Face]] #ASR
 
 
 ** Noviembre 2026
